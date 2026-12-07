@@ -8,4 +8,4 @@ The episode opens with gratitude: you picture something you are grateful for as 
 
 This repository holds the compiled Unity WebGL build only (`Build/`, `StreamingAssets/`, `TemplateData/`, and `index.html`), served through GitHub Pages. The Unity project source is not included.
 
-More about Mindwalk: [lucaswoz.art](https://www.lucaswoz.art)
+More about Mindwalk: [lucaswoz.pages.dev](https://lucaswoz.pages.dev)
